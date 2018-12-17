@@ -1,4 +1,3 @@
-# Setup React project
 ## Beskrivning
 Bara sätta upp grunderna för React
 
