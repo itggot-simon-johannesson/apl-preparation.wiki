@@ -1,11 +1,11 @@
 ## Beskrivning
-Bara sätta upp grunderna för React
+Gör en väder-app med react
 
 ## Språk, ramverk och program
-* Ruby
-* Ruby on Rails
 * React
 * Javascript
+* HTML
+* CSS
 
 ## Utvecklingsdagbok
 ### Datum Vad hände? Vad gick fel? Vad ska jag göra imorn?
