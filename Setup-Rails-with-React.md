@@ -10,4 +10,4 @@ Gör en väder-app med react
 ## Utvecklingsdagbok
 ### Datum Vad hände? Vad gick fel? Vad ska jag göra imorn?
 
-## 17/12
+## 9/1/2019
