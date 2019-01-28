@@ -24,3 +24,8 @@ Gör en väder-app med react
 * jag fortsatte med header och knapparna som nu funkar typ. Det är en dock en bug som förstör allt.
 * Det är en bug som gör att knapptrycken ligger ett steg efter hela tiden.
 * Jag ska ta en pause från header och fokusera på väderappens content och meny.
+
+## 15/1/2019
+* 
+*
+*
